@@ -1,7 +1,7 @@
 {
   "name": "exposure-check",
   "displayName": "Exposure Check",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A guided internet exposure check from MyPrivacyTOOL: what data brokers, public records, social accounts, forgotten accounts, breaches and browser signals may show \u2014 what it means and what to do first.",
   "author": {
     "name": "MyPrivacyTOOL",
