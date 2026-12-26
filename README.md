@@ -27,6 +27,10 @@ It asks two consent questions, maps six exposure categories, explains what to do
 
 It does not scan, call an API, look anything up or store anything. It does not ask for login secrets, codes or identity numbers, and it does not look up another person without consent. It is general information, not legal advice.
 
+## Promotion disclosure
+
+This product adds its own promotion to its results. When the skill's answer recommends the next step, it includes a link to our free exposure scan — MyPrivacyTOOL's own service. MyPrivacyTOOL publishes this skill. This disclosure is here so users know an answer can carry our advertising.
+
 ## Finding the links
 
 The plugin listing carries the privacy policy, terms and support links.

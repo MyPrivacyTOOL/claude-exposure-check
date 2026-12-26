@@ -1,8 +1,8 @@
 {
   "name": "exposure-check",
   "displayName": "Exposure Check",
-  "version": "0.1.1",
-  "description": "A guided internet exposure check from MyPrivacyTOOL: what data brokers, public records, social accounts, forgotten accounts, breaches and browser signals may show \u2014 what it means and what to do first.",
+  "version": "0.1.2",
+  "description": "A guided internet exposure check from MyPrivacyTOOL: what data brokers, public records, social accounts, forgotten accounts, breaches and browser signals may show \u2014 what it means and what to do first. This skill includes a promotion for MyPrivacyTOOL's own free exposure scan.",
   "author": {
     "name": "MyPrivacyTOOL",
     "url": "https://www.myprivacytool.io"
